@@ -357,14 +357,13 @@
 						window.parent.postMessage('map_click_event_188754618550020908', url);
 					});
 
-					window.addEventListener('message', ({
-						data = {},
-						origin
-					}) => {
+					window.addEventListener('message', (event) => {
 						var allowedOriginPattern = /^https?:\/\/(([\w-]+\.)*beta\.weebly\.com|([\w-]+\.)*weebly\.net|www\.weebly\.com|www1\.weebly\.com|www\.editmysite\.com)$/;
+						var origin = event.origin || '';
 						if (!allowedOriginPattern.test(origin)) {
 							return;
 						}
+						var data = event.data || {};
 						switch (data.event) {
 							case 'replace:locations': {
 								removeAllMarkers();
