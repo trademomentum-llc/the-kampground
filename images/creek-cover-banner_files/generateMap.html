@@ -358,9 +358,15 @@
 					});
 
 					window.addEventListener('message', (event) => {
-						var allowedOriginPattern = /^https?:\/\/(([\w-]+\.)*beta\.weebly\.com|([\w-]+\.)*weebly\.net|www\.weebly\.com|www1\.weebly\.com|www\.editmysite\.com)$/;
+						var allowedHostnamePattern = /^(([\w-]+\.)*beta\.weebly\.com|([\w-]+\.)*weebly\.net|www\.weebly\.com|www1\.weebly\.com|www\.editmysite\.com)$/;
 						var origin = event.origin || '';
-						if (!allowedOriginPattern.test(origin)) {
+						var originUrl;
+						try {
+							originUrl = new URL(origin);
+						} catch (e) {
+							return;
+						}
+						if (originUrl.protocol !== 'https:' || !allowedHostnamePattern.test(originUrl.hostname)) {
 							return;
 						}
 						var data = event.data || {};
