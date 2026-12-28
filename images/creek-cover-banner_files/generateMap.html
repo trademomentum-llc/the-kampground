@@ -357,14 +357,19 @@
 						window.parent.postMessage('map_click_event_188754618550020908', url);
 					});
 
-					window.addEventListener('message', ({
-						data = {},
-						origin
-					}) => {
-						var allowedOriginPattern = /^https?:\/\/(([\w-]+\.)*beta\.weebly\.com|([\w-]+\.)*weebly\.net|www\.weebly\.com|www1\.weebly\.com|www\.editmysite\.com)$/;
-						if (!allowedOriginPattern.test(origin)) {
+					window.addEventListener('message', (event) => {
+						var allowedHostnamePattern = /^(([\w-]+\.)*beta\.weebly\.com|([\w-]+\.)*weebly\.net|www\.weebly\.com|www1\.weebly\.com|www\.editmysite\.com)$/;
+						var origin = event.origin || '';
+						var originUrl;
+						try {
+							originUrl = new URL(origin);
+						} catch (e) {
 							return;
 						}
+						if (originUrl.protocol !== 'https:' || !allowedHostnamePattern.test(originUrl.hostname)) {
+							return;
+						}
+						var data = event.data || {};
 						switch (data.event) {
 							case 'replace:locations': {
 								removeAllMarkers();
