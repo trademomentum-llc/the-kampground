@@ -9,7 +9,7 @@ sources:
   - code: site/site.js
   - code: design-system/components/bundle.css
   - code: design-system/tokens.css
-verified_at: bfacada
+verified_at: 4b05241
 ---
 
 # Website
@@ -25,6 +25,8 @@ Edit `site/index.html` for words and photos, `site/site.css` for this page's lay
 > ⚠️ Cards with `fade-in-up` start invisible and are revealed by `site/site.js`. `site/site.css` shows them when scripts are off; keep that rule.
 
 > ⚠️ Paths in `site/index.html` start with `/assets/` or `/images/`. Those folders exist only after the publish script runs, so opening the file directly shows an unstyled page.
+
+> ⚠️ Every photo with rounded corners sits in an element with class `photo`, which draws the frame and the vignette. An `img` on its own stays square and flat. The hero and the fishing banner are full-width and square on purpose.
 
 ## Left out on purpose
 
