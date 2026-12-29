@@ -1,0 +1,14 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": null,
+  "installCommand": "echo static",
+  "buildCommand": "sh scripts/vercel-publish.sh",
+  "outputDirectory": "dist",
+  "cleanUrls": true,
+  "rewrites": [
+    {
+      "source": "/((?!assets/|images/).*)",
+      "destination": "/index.html"
+    }
+  ]
+}

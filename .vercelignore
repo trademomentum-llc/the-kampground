@@ -1,0 +1,8 @@
+The-Kampground.zip
+The-Kampground/*.zip
+The-Kampground/*.png
+The-Kampground/thekampground
+*.pdf
+/images
+dist
+.DS_Store
