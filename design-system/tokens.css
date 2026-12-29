@@ -1,0 +1,294 @@
+/* The Kampground — generated from tokens.json */
+:root, [data-theme="light"] {
+  --Earthy: #835100; /* Accent on light grounds: labels and link hovers on cream (6.0:1) and stone (5.3:1), and the logo lettering. Replaces the earlier gold there. Too dark on forest (2.3:1). */
+  --Sky: #0082fc; /* Logo and 3D icons; large shapes and illustration. Not for small text: 3.4:1 on cream, 3.0:1 on stone, 4.2:1 on forest. */
+  --Grass: #248700; /* Logo and 3D icons; large shapes and illustration. Not for small text: 4.2:1 on cream, 3.7:1 on stone, 3.4:1 on forest. */
+  --Grains: #ffe789; /* Accent on forest (12.8:1): labels, bullets, links, hovers and the logo lettering. Replaces the earlier gold there. Never as text or a lone shape on cream or stone. */
+  --Sunset: #ff6624; /* Hover fill of filled buttons, always with forest text (5.4:1). Logo and 3D icons. Not for text on cream (2.6:1) or stone (2.3:1). */
+  --cream: #f7f4ee; /* Page background and light sections; mobile menu ground. */
+  --stone: #eae6df; /* Cards on cream, and the contact section ground. */
+  --stone-hover: #e0ddd6; /* Amenity card ground on hover. A bare hex in style.css; the name was added here. */
+  --forest: #1c2420; /* Text and headings on cream and stone; primary button fill; dark section and footer ground. */
+  --sage: #5e6b60; /* Secondary text and section labels on cream (5.1:1) and stone (4.5:1). Too faint on forest (2.8:1) and on stone-hover (4.1:1). */
+  --light-text: #f0ebe1; /* Text on forest, on photo scrims, and on the primary button. */
+  --field-border: #c4beb4; /* The site's newsletter input outline. 1.7:1 on cream, below the 3:1 a control edge needs, so bundle.css uses sage instead. A bare hex in style.css; the name was added here. */
+  --cream-92: rgba(247, 244, 238, 0.92); /* Navigation bar ground once the page scrolls, over a 10px backdrop blur. */
+  --light-text-85: rgba(240, 235, 225, 0.85); /* Photo banner paragraph, on scrim-50. */
+  --light-text-80: rgba(240, 235, 225, 0.8); /* Hero paragraph, on the hero scrim. */
+  --light-text-70: rgba(240, 235, 225, 0.7); /* Hero contact strip; event section paragraph on forest (7.2:1). */
+  --light-text-60: rgba(240, 235, 225, 0.6); /* Hero label; footer links and social icons on forest (5.7:1). */
+  --light-text-50: rgba(240, 235, 225, 0.5); /* The site's footer tagline color, 4.4:1 on forest. Decorative only here; bundle.css sets the tagline in light-text-60. */
+  --light-text-40: rgba(240, 235, 225, 0.4); /* Outline button border (3.3:1 on forest). Not for text; the site sets its footer address in it, and bundle.css uses light-text-60 instead. */
+  --light-text-30: rgba(240, 235, 225, 0.3); /* Separators in the hero contact strip. Decorative only. */
+  --light-text-15: rgba(240, 235, 225, 0.15); /* Hairline above the hero contact strip. Decorative only. */
+  --light-text-10: rgba(240, 235, 225, 0.1); /* Hairline above the footer legal line. Decorative only. */
+  --scrim-35: rgba(28, 36, 32, 0.35); /* Top of the hero scrim gradient. */
+  --scrim-50: rgba(28, 36, 32, 0.5); /* Middle of the hero scrim; flat overlay on the photo banner. */
+  --scrim-85: rgba(28, 36, 32, 0.85); /* Bottom of the hero scrim, behind the contact strip. */
+  --hero-text-shadow: 0 2px 30px rgba(0, 0, 0, 0.3); /* text-shadow on hero-title over a photo. */
+  --banner-text-shadow: 0 2px 40px rgba(0, 0, 0, 0.4); /* text-shadow on banner-title over a photo. */
+  --photo-vignette: inset 0 6px 14px rgba(28, 36, 32, 0.7), inset 0 0 52px rgba(28, 36, 32, 0.55), inset 0 0 0 1px rgba(28, 36, 32, 0.4); /* Vignette painted over a gallery photo: darker edges, strongest under the top edge, so the photo sits below the page. */
+  --photo-edge: 0 0 0 2.5px #ddd7cb, 0 -1px 1px 2.5px rgba(28, 36, 32, 0.38), 0 1.5px 1px 2.5px #ffffff; /* Beveled 2.5px rim around a sunken photo on cream or stone: shaded along the top, lit along the bottom. */
+}
+:root {
+  --space-5: 5px; /* Between hamburger bars. */
+  --space-8: 8px; /* Inside small groups: card title to text, arrow to label, stacked strip items. */
+  --space-10: 10px; /* Primary button, top and bottom. */
+  --space-12: 12px; /* Outline button, top and bottom; bullet to text. */
+  --space-16: 16px; /* Label to headline; gallery gap; list rows. */
+  --space-20: 20px; /* Hero label to title; photo to category. */
+  --space-24: 24px; /* Card grid gap; headline to paragraph; button gap; input side padding. */
+  --space-28: 28px; /* Primary button sides. */
+  --space-32: 32px; /* Navigation gap; outline button sides; amenity card sides; between contact blocks. */
+  --space-36: 36px; /* Hero paragraph to buttons. */
+  --space-40: 40px; /* Amenity card top and bottom; footer and location column gap. */
+  --space-48: 48px; /* Section headline to content. */
+  --space-60: 60px; /* Two-column gap; footer grid to legal line. */
+  --space-80: 80px; /* Section padding on phones; footer top. */
+  --space-100: 100px; /* Hero bottom padding on phones. */
+  --space-120: 120px; /* Section padding on wide screens. */
+  --radius-surface: 10px; /* Cards, photos and maps. Bands that run the full width of the window stay square. */
+  --radius-pill: 100px; /* Buttons and the newsletter field. The field and its button each round only their outer end. */
+  --container: 1400px; /* Widest content width, centered. */
+  --gutter: 5vw; /* Left and right padding of every section. */
+  --nav-height: 80px; /* Fixed navigation bar. */
+  --field-height: 48px; /* Newsletter input and button. */
+  --text-width: 520px; /* Widest hero paragraph. */
+  --breakpoint: 768px; /* At and below this width: hamburger menu, one-column grids, 80px sections. */
+  --font-display: "DM Serif Display", serif;
+  --font-body: "Inter", sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+  --text-hero-title: 400 130px/0.95 var(--font-display); /* Hero name only, uppercase, light-text on the hero scrim. Fluid: clamp(44px, 9vw, 130px). */
+  --text-banner-title: 400 72px/0.95 var(--font-display); /* Photo banner headline, uppercase, light-text. Fluid: clamp(32px, 5vw, 72px). */
+  --text-section-title: 400 64px/0.95 var(--font-display); /* Section headline in title case; forest on cream or stone, light-text on forest. Fluid: clamp(32px, 5vw, 64px). */
+  --text-menu-link: 400 32px/1.6 var(--font-display); /* Mobile menu links, forest on cream. */
+  --text-card-title: 400 22px/1.6 var(--font-display); /* Amenity and accommodation card titles, forest. */
+  --text-lead: 400 32px/1.3 var(--font-body); /* Centered introduction, 900px wide at most. Fluid: clamp(20px, 3vw, 32px). Defined in style.css, not used on the page. */
+  --text-body: 400 16px/1.6 var(--font-body); /* Default text; hero and banner paragraphs. */
+  --text-address: 400 16px/1.8 var(--font-body); /* Postal address. The name line is weight 600. */
+  --text-about: 400 15px/1.7 var(--font-body); /* About copy, 480px wide at most. */
+  --text-body-small: 400 14px/1.6 var(--font-body); /* Card descriptions in sage; footer tagline. */
+  --text-footer-link: 400 14px/2.2 var(--font-body); /* Footer column links in light-text-60. */
+  --text-contact-mono: 400 14px/1.8 var(--font-mono); /* Phone and email in the contact section, sage. */
+  --text-list-item: 400 14px/1.6 var(--font-mono); /* Feature list items, light-text on forest. */
+  --text-wordmark-footer: 400 14px/1.6 var(--font-mono); /* Plain-text stand-in for the logo in the footer, uppercase. */
+  --text-wordmark: 400 13px/1.6 var(--font-mono); /* Plain-text stand-in for the logo in the navigation bar, uppercase. Use only where an image cannot load. */
+  --text-nav-link: 400 13px/1.6 var(--font-mono); /* Navigation links and arrow links, uppercase. */
+  --text-button-outline: 400 13px/1.6 var(--font-mono); /* Outline button label, uppercase. */
+  --text-button: 400 12px/1.6 var(--font-mono); /* Primary button label, uppercase. */
+  --text-strip: 400 12px/1.6 var(--font-mono); /* Hero contact strip, uppercase, light-text-70. */
+  --text-footer-contact-mono: 400 12px/1.8 var(--font-mono); /* Footer address and phone. */
+  --text-label: 400 11px/1.6 var(--font-mono); /* Section labels, hero label and footer column heads, uppercase. */
+  --text-category: 400 11px/1.6 var(--font-mono); /* Accommodation category, uppercase, sage. */
+  --text-legal: 400 11px/1.6 var(--font-mono); /* Copyright line in the footer. */
+}
+.hero-title {
+  font-family: var(--font-display);
+  font-size: 130px;
+  line-height: 0.95;
+  font-weight: 400;
+  letter-spacing: -0.03em;
+}
+.banner-title {
+  font-family: var(--font-display);
+  font-size: 72px;
+  line-height: 0.95;
+  font-weight: 400;
+  letter-spacing: 0;
+}
+.section-title {
+  font-family: var(--font-display);
+  font-size: 64px;
+  line-height: 0.95;
+  font-weight: 400;
+  letter-spacing: 0;
+}
+.menu-link {
+  font-family: var(--font-display);
+  font-size: 32px;
+  line-height: 1.6;
+  font-weight: 400;
+  letter-spacing: 0;
+}
+.card-title {
+  font-family: var(--font-display);
+  font-size: 22px;
+  line-height: 1.6;
+  font-weight: 400;
+  letter-spacing: 0;
+}
+.lead {
+  font-family: var(--font-body);
+  font-size: 32px;
+  line-height: 1.3;
+  font-weight: 400;
+  letter-spacing: 0;
+}
+.body {
+  font-family: var(--font-body);
+  font-size: 16px;
+  line-height: 1.6;
+  font-weight: 400;
+  letter-spacing: 0;
+}
+.address {
+  font-family: var(--font-body);
+  font-size: 16px;
+  line-height: 1.8;
+  font-weight: 400;
+  letter-spacing: 0;
+}
+.about {
+  font-family: var(--font-body);
+  font-size: 15px;
+  line-height: 1.7;
+  font-weight: 400;
+  letter-spacing: 0;
+}
+.body-small {
+  font-family: var(--font-body);
+  font-size: 14px;
+  line-height: 1.6;
+  font-weight: 400;
+  letter-spacing: 0;
+}
+.footer-link {
+  font-family: var(--font-body);
+  font-size: 14px;
+  line-height: 2.2;
+  font-weight: 400;
+  letter-spacing: 0;
+}
+.contact-mono {
+  font-family: var(--font-mono);
+  font-size: 14px;
+  line-height: 1.8;
+  font-weight: 400;
+  letter-spacing: 0;
+}
+.list-item {
+  font-family: var(--font-mono);
+  font-size: 14px;
+  line-height: 1.6;
+  font-weight: 400;
+  letter-spacing: 0;
+}
+.wordmark-footer {
+  font-family: var(--font-mono);
+  font-size: 14px;
+  line-height: 1.6;
+  font-weight: 400;
+  letter-spacing: 0.12em;
+}
+.wordmark {
+  font-family: var(--font-mono);
+  font-size: 13px;
+  line-height: 1.6;
+  font-weight: 400;
+  letter-spacing: 0.12em;
+}
+.nav-link {
+  font-family: var(--font-mono);
+  font-size: 13px;
+  line-height: 1.6;
+  font-weight: 400;
+  letter-spacing: 0.08em;
+}
+.button-outline {
+  font-family: var(--font-mono);
+  font-size: 13px;
+  line-height: 1.6;
+  font-weight: 400;
+  letter-spacing: 0;
+}
+.button {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  line-height: 1.6;
+  font-weight: 400;
+  letter-spacing: 0;
+}
+.strip {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  line-height: 1.6;
+  font-weight: 400;
+  letter-spacing: 0.08em;
+}
+.footer-contact-mono {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  line-height: 1.8;
+  font-weight: 400;
+  letter-spacing: 0;
+}
+.label {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  line-height: 1.6;
+  font-weight: 400;
+  letter-spacing: 0.15em;
+}
+.category {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  line-height: 1.6;
+  font-weight: 400;
+  letter-spacing: 0.1em;
+}
+.legal {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  line-height: 1.6;
+  font-weight: 400;
+  letter-spacing: 0;
+}
+@font-face {
+  font-family: "DM Serif Display";
+  src: url("fonts/DMSerifDisplay-400.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Inter";
+  src: url("fonts/Inter-300.woff2") format("woff2");
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Inter";
+  src: url("fonts/Inter-400.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Inter";
+  src: url("fonts/Inter-500.woff2") format("woff2");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Inter";
+  src: url("fonts/Inter-600.woff2") format("woff2");
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "JetBrains Mono";
+  src: url("fonts/JetBrainsMono-400.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "JetBrains Mono";
+  src: url("fonts/JetBrainsMono-500.woff2") format("woff2");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}

@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex">
+<link rel="stylesheet" href="../../tokens.css"><link rel="stylesheet" href="../bundle.css"><script src="../bundle.js" defer></script>
+<title>Cover</title>
+<style>
+html,body{margin:0;background:var(--cream)}
+.cover{position:relative;width:960px;height:320px;overflow:hidden;background:var(--cream)}
+svg{position:absolute;inset:0;display:block}
+.Earthy{fill:var(--Earthy)}.Sky{fill:var(--Sky)}.Grass{fill:var(--Grass)}.Grains{fill:var(--Grains)}.Sunset{fill:var(--Sunset)}
+.text{position:absolute;left:var(--space-32);bottom:var(--space-28);width:440px}
+.name{margin:0;font:400 72px/.95 var(--font-display);letter-spacing:-0.03em;color:var(--Earthy)}
+.tag{margin:var(--space-16) 0 0;font:400 14px/1.6 var(--font-body);color:var(--sage)}
+</style></head>
+<body>
+<div class="cover">
+<!-- Blocks: Sky 480x176, Grains 480x144, Grass bank, Sunset half-disc of 100 (space-100), Earthy pods, all at full value.
+     Arrangement: the logo mark enlarged and bled off three edges.
+     Pattern: literal motif, pill bars for the sun on the pond, because the brand is a pond at sunset.
+     Scales: bars 20 high on a 36 pitch (space-20, space-36), pods 32 wide (space-32), stems 12 (space-12). -->
+<svg width="960" height="320" viewBox="0 0 960 320" aria-hidden="true">
+<rect class="Sky" x="480" y="0" width="480" height="176"/><rect class="Grains" x="480" y="176" width="480" height="144"/>
+<path class="Sunset" d="M548 176a100 100 0 0 1 200 0z"/>
+<g class="Sunset"><rect x="560" y="196" width="176" height="20" rx="10"/><rect x="588" y="232" width="120" height="20" rx="10"/><rect x="616" y="268" width="64" height="20" rx="10"/></g>
+<path class="Grass" d="M650 320C720 262 840 236 960 236V320Z"/>
+<g class="Grass"><rect x="802" y="60" width="12" height="220" rx="6"/><rect x="870" y="24" width="12" height="240" rx="6"/></g>
+<g class="Earthy"><rect x="792" y="84" width="32" height="84" rx="16"/><rect x="860" y="48" width="32" height="84" rx="16"/></g>
+</svg>
+<div class="text"><p class="name">The<br>Kampground</p><p class="tag">25 acres of honest Midwest camping just east of Springfield.</p></div>
+</div>
+</body>
+</html>

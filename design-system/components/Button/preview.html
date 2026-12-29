@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex">
+<link rel="stylesheet" href="../../tokens.css"><link rel="stylesheet" href="../bundle.css"><script src="../bundle.js" defer></script>
+<title>Button</title>
+<style>
+.row{display:flex;flex-wrap:wrap;align-items:center;gap:var(--space-24);padding:var(--space-24)}
+.cream{background:var(--cream)}.dark{background:var(--forest)}
+.cap{font:14px/1.6 var(--font-body);color:var(--sage)}.dark .cap{color:var(--light-text-70)}
+.btn-primary.is-hover{background:var(--Sunset);color:var(--forest)}.btn-outline.is-hover{background:var(--light-text);color:var(--forest)}
+</style></head>
+<body>
+<div class="row cream"><a class="btn-primary" href="#">Book Your Stay</a><a class="btn-primary is-hover" href="#">Book Your Stay</a><span class="cap">Primary, then hover</span></div>
+<div class="row dark"><a class="btn-outline" href="#">Plan Your Adventure</a><a class="btn-outline is-hover" href="#">Plan Your Adventure</a><span class="cap">Outline, then hover</span></div>
+</body>
+</html>

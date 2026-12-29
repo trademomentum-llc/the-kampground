@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>The Kampground design system</title>
+<script>if(location.protocol!=='file:')document.write('<base href="/design-system/">')</script>
+<link rel="icon" href="assets/Logos/kampground-mark.svg">
+<link rel="stylesheet" href="tokens.css">
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:var(--cream);color:var(--forest);font:400 16px/1.6 var(--font-body)}
+main{max-width:1160px;margin:0 auto;padding:var(--space-48) var(--space-24)}
+main>.logo{display:block;width:380px;max-width:100%;height:auto}
+h1{margin:var(--space-24) 0 0;font:400 48px/1 var(--font-display)}
+h2{margin:var(--space-60) 0 0;font:400 32px/1.1 var(--font-display)}
+a{color:var(--Earthy)}a:focus-visible{outline:2px solid var(--forest);outline-offset:3px}
+ul{list-style:none;display:flex;flex-wrap:wrap;gap:var(--space-24);margin:var(--space-32) 0 0;padding:0}
+li span{display:block;width:120px;height:72px;border-radius:var(--radius-surface);margin-bottom:var(--space-8)}
+li code{display:block;font:400 13px/1.6 var(--font-mono);color:var(--sage)}
+figure{margin:var(--space-24) 0 0}
+figcaption{margin-bottom:var(--space-8);font:400 14px/1.6 var(--font-mono)}
+.f{width:100%;max-width:calc(var(--w)*1px);overflow:hidden;border-radius:var(--radius-surface);background:var(--stone)}
+iframe{display:block;border:0;transform-origin:0 0}
+</style>
+</head>
+<body>
+<main>
+<img src="assets/Logos/kampground-logo.svg" alt="The Kampground" class="logo">
+<h1>Design system</h1>
+<ul><li><span style="background:var(--Earthy)"></span>Earthy<code>#835100</code></li><li><span style="background:var(--Sky)"></span>Sky<code>#0082fc</code></li><li><span style="background:var(--Grass)"></span>Grass<code>#248700</code></li><li><span style="background:var(--Grains)"></span>Grains<code>#ffe789</code></li><li><span style="background:var(--Sunset)"></span>Sunset<code>#ff6624</code></li></ul>
+<section><h2>Brand</h2>
+<figure><figcaption><a href="components/Icon3D/preview.html">Icon3D</a></figcaption><div class="f" style="--w:1000;--h:540"><iframe src="components/Icon3D/preview.html" title="Icon3D preview" width="1000" height="540" loading="lazy"></iframe></div></figure>
+<figure><figcaption><a href="components/Logo/preview.html">Logo</a></figcaption><div class="f" style="--w:1000;--h:600"><iframe src="components/Logo/preview.html" title="Logo preview" width="1000" height="600" loading="lazy"></iframe></div></figure>
+</section>
+<section><h2>Actions</h2>
+<figure><figcaption><a href="components/Button/preview.html">Button</a></figcaption><div class="f" style="--w:960;--h:182"><iframe src="components/Button/preview.html" title="Button preview" width="960" height="182" loading="lazy"></iframe></div></figure>
+<figure><figcaption><a href="components/LinkArrow/preview.html">LinkArrow</a></figcaption><div class="f" style="--w:960;--h:132"><iframe src="components/LinkArrow/preview.html" title="LinkArrow preview" width="960" height="132" loading="lazy"></iframe></div></figure>
+</section>
+<section><h2>Navigation</h2>
+<figure><figcaption><a href="components/Footer/preview.html">Footer</a></figcaption><div class="f" style="--w:1200;--h:442"><iframe src="components/Footer/preview.html" title="Footer preview" width="1200" height="442" loading="lazy"></iframe></div></figure>
+<figure><figcaption><a href="components/MobileMenu/preview.html">MobileMenu</a></figcaption><div class="f" style="--w:960;--h:560"><iframe src="components/MobileMenu/preview.html" title="MobileMenu preview" width="960" height="560" loading="lazy"></iframe></div></figure>
+<figure><figcaption><a href="components/NavBar/preview.html">NavBar</a></figcaption><div class="f" style="--w:1280;--h:176"><iframe src="components/NavBar/preview.html" title="NavBar preview" width="1280" height="176" loading="lazy"></iframe></div></figure>
+</section>
+<section><h2>Page sections</h2>
+<figure><figcaption><a href="components/Hero/preview.html">Hero</a></figcaption><div class="f" style="--w:1200;--h:680"><iframe src="components/Hero/preview.html" title="Hero preview" width="1200" height="680" loading="lazy"></iframe></div></figure>
+<figure><figcaption><a href="components/PhotoBanner/preview.html">PhotoBanner</a></figcaption><div class="f" style="--w:1200;--h:480"><iframe src="components/PhotoBanner/preview.html" title="PhotoBanner preview" width="1200" height="480" loading="lazy"></iframe></div></figure>
+<figure><figcaption><a href="components/SectionHeading/preview.html">SectionHeading</a></figcaption><div class="f" style="--w:1200;--h:456"><iframe src="components/SectionHeading/preview.html" title="SectionHeading preview" width="1200" height="456" loading="lazy"></iframe></div></figure>
+</section>
+<section><h2>Cards</h2>
+<figure><figcaption><a href="components/AccommodationCard/preview.html">AccommodationCard</a></figcaption><div class="f" style="--w:1100;--h:503"><iframe src="components/AccommodationCard/preview.html" title="AccommodationCard preview" width="1100" height="503" loading="lazy"></iframe></div></figure>
+<figure><figcaption><a href="components/AmenityCard/preview.html">AmenityCard</a></figcaption><div class="f" style="--w:1100;--h:793"><iframe src="components/AmenityCard/preview.html" title="AmenityCard preview" width="1100" height="793" loading="lazy"></iframe></div></figure>
+</section>
+<section><h2>Content</h2>
+<figure><figcaption><a href="components/ContactBlock/preview.html">ContactBlock</a></figcaption><div class="f" style="--w:960;--h:330"><iframe src="components/ContactBlock/preview.html" title="ContactBlock preview" width="960" height="330" loading="lazy"></iframe></div></figure>
+<figure><figcaption><a href="components/FeatureList/preview.html">FeatureList</a></figcaption><div class="f" style="--w:960;--h:240"><iframe src="components/FeatureList/preview.html" title="FeatureList preview" width="960" height="240" loading="lazy"></iframe></div></figure>
+<figure><figcaption><a href="components/PhotoGallery/preview.html">PhotoGallery</a></figcaption><div class="f" style="--w:960;--h:588"><iframe src="components/PhotoGallery/preview.html" title="PhotoGallery preview" width="960" height="588" loading="lazy"></iframe></div></figure>
+</section>
+<section><h2>Forms</h2>
+<figure><figcaption><a href="components/NewsletterForm/preview.html">NewsletterForm</a></figcaption><div class="f" style="--w:960;--h:130"><iframe src="components/NewsletterForm/preview.html" title="NewsletterForm preview" width="960" height="130" loading="lazy"></iframe></div></figure>
+</section>
+</main>
+<script>
+function fit(){document.querySelectorAll('.f').forEach(function(f){var s=getComputedStyle(f),w=+s.getPropertyValue('--w'),h=+s.getPropertyValue('--h'),k=Math.min(1,f.clientWidth/w);f.firstChild.style.transform='scale('+k+')';f.style.height=h*k+'px'})}
+fit();addEventListener('resize',fit)
+</script>
+</body>
+</html>

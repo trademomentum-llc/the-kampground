@@ -15,3 +15,9 @@ test -f "$OUT/index.html"
 test -f "$OUT/assets/index-CZ_s2SwQ.js"
 test -f "$OUT/images/sunset-sky.jpg"
 test -f "$OUT/images/camping-circle.png"
+
+# The design system is served at /design-system. Its previews use the site's /images.
+cp -R "$ROOT/design-system" "$OUT/design-system"
+rm -rf "$OUT/design-system/source"
+test -f "$OUT/design-system/index.html"
+test -f "$OUT/design-system/tokens.css"
