@@ -75,7 +75,8 @@ The Kampground is a 25-acre family campground in Mechanicsburg, Illinois, just e
 - Use `space-24` between cards, `space-48` under a section headline, `space-60` between two columns.
 - Cards and photos have softly rounded corners (`radius-surface`). Full-width bands stay square. Buttons and the newsletter field are pills (`radius-pill`). Nothing sits in between.
 - No card borders and no drop shadows. Separate by ground color.
-- Depth goes inward: gallery photos sink into the page with `photo-vignette` and `photo-edge`. Nothing is lifted off the page.
+- Depth goes inward: every photo with rounded corners sinks into the page with `photo-vignette` and `photo-edge`. Wrap the `img` in an element with class `photo`. Nothing is lifted off the page.
+- The hero and the photo banner run edge to edge, stay square and take no frame.
 
 ## 5. Imagery
 
@@ -97,8 +98,7 @@ The Kampground is a 25-acre family campground in Mechanicsburg, Illinois, just e
 | Behavior | Value |
 | --- | --- |
 | Color and background hovers | 0.3s |
-| Accommodation photo on hover | Scale 1.03, 0.4s ease |
-| Gallery photo on hover | Scale 1.05 behind a still frame, 0.5s ease |
+| Framed photo on hover | Scale 1.05 behind a still frame, 0.5s ease |
 | Cards entering the view | Fade and rise 30px, 0.8s ease (`fade-in-up`, then add `visible`) |
 | 3D icons | Tilt toward the pointer, open on hover or tap, spin on drag. Still at rest |
 | Keyboard focus | 2px solid ring, 3px offset: `forest` on light grounds, `light-text` on dark |
