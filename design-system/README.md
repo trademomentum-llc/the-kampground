@@ -134,7 +134,7 @@ Contrast was measured. Screen reader and keyboard behavior on the live site was 
 
 | Path | What it is |
 | --- | --- |
-| `index.html` | The component gallery, served at `/design-system` |
+| `index.html` | The component gallery. Open it from a local copy; it is not on the public site |
 | `tokens.css` | Every token as a CSS variable, plus the fonts |
 | `tokens.json` | The same tokens as data |
 | `components/bundle.css` | Styles for all components; load it after `tokens.css` |
@@ -143,6 +143,6 @@ Contrast was measured. Screen reader and keyboard behavior on the live site was 
 | `assets/Logos`, `assets/Icons` | Logo files, and still images of the icons |
 | `source/` | Source of the 3D icons. `npm install && npm run build` rebuilds `bundle.js` |
 
-Previews take their photos from the site's own `/images` folder. `scripts/vercel-publish.sh` copies this folder into the published site.
+The website uses these files directly: `scripts/vercel-publish.sh` copies the tokens, styles, icons and logos into the published site, so a change here changes the site. Previews take their photos from the repository's `images/` folder.
 
 Fonts are under the SIL Open Font License 1.1. three.js is under the MIT License.

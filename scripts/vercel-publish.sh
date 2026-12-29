@@ -1,23 +1,20 @@
 #!/bin/sh
-# Publish the static Kampground site as the Vercel output.
-# The bundle requests /images/*.jpg (lowercase). The site folder already
-# uses those names. The repo-root images/ copies do not (sunset-sky.JPG,
-# camping-circle.PNG) and must not be the files Vercel serves.
+# Build the site into dist/, which Vercel serves at the root of the domain.
+# Page:   site/            Brand:  design-system/ (tokens, styles, icons, logos)
 set -eu
 ROOT="$(CDPATH= cd -- "$(dirname "$0")/.." && pwd)"
-SRC="$ROOT/The-Kampground/thekampground-website"
+SITE="$ROOT/site"
+DS="$ROOT/design-system"
 OUT="$ROOT/dist"
 rm -rf "$OUT"
-mkdir -p "$OUT"
-cp -R "$SRC"/. "$OUT"/
-rm -f "$OUT/vercel.json" "$OUT/.htaccess"
-test -f "$OUT/index.html"
-test -f "$OUT/assets/index-CZ_s2SwQ.js"
-test -f "$OUT/images/sunset-sky.jpg"
-test -f "$OUT/images/camping-circle.png"
+mkdir -p "$OUT/assets/components"
+cp "$SITE/index.html" "$OUT/"
+cp "$SITE/site.css" "$SITE/site.js" "$DS/tokens.css" "$OUT/assets/"
+cp "$DS/components/bundle.css" "$DS/components/bundle.js" "$OUT/assets/components/"
+cp -R "$DS/fonts" "$DS/assets/Logos" "$DS/assets/Icons" "$OUT/assets/"
+cp -R "$SITE/images" "$OUT/images"
 
-# The design system is served at /design-system. Its previews use the site's /images.
-cp -R "$ROOT/design-system" "$OUT/design-system"
-rm -rf "$OUT/design-system/source"
-test -f "$OUT/design-system/index.html"
-test -f "$OUT/design-system/tokens.css"
+# Stop the deployment if the page points at a file that is not there.
+grep -oE '(src|href)="/[^"]+"' "$OUT/index.html" | cut -d'"' -f2 | sort -u | while read -r f; do
+  test -f "$OUT$f" || { echo "Missing file: $f" >&2; exit 1; }
+done
