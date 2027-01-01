@@ -7,7 +7,7 @@ sources:
   - code: scripts/vercel-publish.sh
   - code: vercel.json
   - code: .vercelignore
-verified_at: bfacada
+verified_at: e0ec461
 ---
 
 # Publishing
